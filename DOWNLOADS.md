@@ -1,5 +1,5 @@
 plugin|downloads
 ------|----------
 [**agjjquery**](https://www.npmjs.com/package/agjjquery)|[420](https://www.npmjs.com/package/agjjquery)
-[**agjcalendar**](https://www.npmjs.com/package/agjcalendar)|[1,263](https://www.npmjs.com/package/agjcalendar)
-**Total downloads across all plugins**|**1,683**
+[**agjcalendar**](https://www.npmjs.com/package/agjcalendar)|[1,266](https://www.npmjs.com/package/agjcalendar)
+**Total downloads across all plugins**|**1,686**
